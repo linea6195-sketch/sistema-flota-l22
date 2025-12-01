@@ -1,0 +1,98 @@
+[
+  {
+    "numero": "9",
+    "conductor": "muñoz",
+    "hora_salida": "16:33",
+    "minutos_alerta": 1,
+    "sonido_alerta": "AlertaLarga",
+    "sonido_salida": "Notification",
+    "sonido_llegada": "LlegadaLarga",
+    "salida_notificada": false,
+    "llegada_notificada": false,
+    "alerta_previa_notificada": false
+  },
+  {
+    "numero": "8",
+    "conductor": "zambrano",
+    "hora_salida": "16:48",
+    "minutos_alerta": 1,
+    "sonido_alerta": "AlertaLarga",
+    "sonido_salida": "Notification",
+    "sonido_llegada": "LlegadaLarga",
+    "salida_notificada": false,
+    "llegada_notificada": false,
+    "alerta_previa_notificada": false
+  },
+  {
+    "numero": "12",
+    "conductor": "oliva",
+    "hora_salida": "17:03",
+    "minutos_alerta": 1,
+    "sonido_alerta": "AlertaLarga",
+    "sonido_salida": "Notification",
+    "sonido_llegada": "LlegadaLarga",
+    "salida_notificada": false,
+    "llegada_notificada": false,
+    "alerta_previa_notificada": false
+  },
+  {
+    "numero": "14",
+    "conductor": "mayorga",
+    "hora_salida": "17:18",
+    "minutos_alerta": 1,
+    "sonido_alerta": "AlertaLarga",
+    "sonido_salida": "Notification",
+    "sonido_llegada": "LlegadaLarga",
+    "salida_notificada": false,
+    "llegada_notificada": false,
+    "alerta_previa_notificada": false
+  },
+  {
+    "numero": "3",
+    "conductor": "barria",
+    "hora_salida": "17:33",
+    "minutos_alerta": 1,
+    "sonido_alerta": "AlertaLarga",
+    "sonido_salida": "Notification",
+    "sonido_llegada": "LlegadaLarga",
+    "salida_notificada": false,
+    "llegada_notificada": false,
+    "alerta_previa_notificada": false
+  },
+  {
+    "numero": "15",
+    "conductor": "vasquez",
+    "hora_salida": "17:49",
+    "minutos_alerta": 1,
+    "sonido_alerta": "AlertaLarga",
+    "sonido_salida": "Notification",
+    "sonido_llegada": "LlegadaLarga",
+    "salida_notificada": false,
+    "llegada_notificada": false,
+    "alerta_previa_notificada": false
+  },
+  {
+    "numero": "1",
+    "conductor": "flores",
+    "hora_salida": "18:05",
+    "minutos_alerta": 1,
+    "sonido_alerta": "AlertaLarga",
+    "sonido_salida": "Notification",
+    "sonido_llegada": "LlegadaLarga",
+    "salida_notificada": false,
+    "llegada_notificada": false,
+    "alerta_previa_notificada": false
+  },
+  {
+    "numero": "11",
+    "conductor": "greco",
+    "hora_salida": "17:08",
+    "minutos_alerta": 1,
+    "sonido_alerta": "AlertaLarga",
+    "sonido_salida": "Notification",
+    "sonido_llegada": "LlegadaLarga",
+    "salida_notificada": false,
+    "llegada_notificada": false,
+    "alerta_previa_notificada": false
+  }
+]
