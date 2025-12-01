@@ -79,8 +79,8 @@
     "hora_alerta_previa": "19:01",
     "salida_notificada": false,
     "llegada_notificada": false,
-    "alerta_previa_notificada": false,
-    "sonido_alerta_reproducido": false,
+    "alerta_previa_notificada": true,
+    "sonido_alerta_reproducido": true,
     "sonido_salida_reproducido": false,
     "sonido_llegada_reproducido": false
   },
